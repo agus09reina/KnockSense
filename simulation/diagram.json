@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "author": "Agustin Reina",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-mpu6050", "id": "imu", "top": -140, "left": 320, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -110, "left": 150, "attrs": { "color": "green" } },
+    { "type": "wokwi-led", "id": "led2", "top": -110, "left": 200, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": -40, "left": 140, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": -40, "left": 190, "rotate": 90, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "imu:VCC", "uno:5V", "red", [ "v0" ] ],
+    [ "imu:GND", "uno:GND.2", "black", [ "v0" ] ],
+    [ "imu:SDA", "uno:A4", "white", [ "v0" ] ],
+    [ "imu:SCL", "uno:A5", "gold", [ "v0" ] ],
+    [ "led1:A", "r1:1", "green", [ "v0" ] ],
+    [ "r1:2", "uno:8", "green", [ "v0" ] ],
+    [ "led2:A", "r2:1", "red", [ "v0" ] ],
+    [ "r2:2", "uno:9", "red", [ "v0" ] ],
+    [ "led1:C", "uno:GND.1", "black", [ "v0" ] ],
+    [ "led2:C", "uno:GND.1", "black", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
