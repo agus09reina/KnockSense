@@ -1,0 +1,91 @@
+{
+ "threshold": 5.25,
+ "all_events": {
+  "n": 150,
+  "n_per_class": {
+   "knock": 48,
+   "door": 64,
+   "background": 38
+  },
+  "model_3class_accuracy": 0.6,
+  "model_confusion_matrix": [
+   [
+    23,
+    7,
+    18
+   ],
+   [
+    8,
+    39,
+    17
+   ],
+   [
+    7,
+    3,
+    28
+   ]
+  ],
+  "model_knock": {
+   "precision": 0.6052631578947368,
+   "recall": 0.4791666666666667,
+   "f1": 0.5348837209302325,
+   "accuracy": 0.7333333333333333,
+   "detected": 23,
+   "missed": 25,
+   "false_alarms": 15
+  },
+  "threshold_knock": {
+   "precision": 0.48333333333333334,
+   "recall": 0.6041666666666666,
+   "f1": 0.5370370370370371,
+   "accuracy": 0.6666666666666666,
+   "detected": 29,
+   "missed": 19,
+   "false_alarms": 31
+  }
+ },
+ "clear_impacts": {
+  "n": 83,
+  "n_per_class": {
+   "knock": 32,
+   "door": 38,
+   "background": 13
+  },
+  "model_3class_accuracy": 0.6385542168674698,
+  "model_confusion_matrix": [
+   [
+    23,
+    5,
+    4
+   ],
+   [
+    8,
+    25,
+    5
+   ],
+   [
+    7,
+    1,
+    5
+   ]
+  ],
+  "model_knock": {
+   "precision": 0.6052631578947368,
+   "recall": 0.71875,
+   "f1": 0.6571428571428571,
+   "accuracy": 0.7108433734939759,
+   "detected": 23,
+   "missed": 9,
+   "false_alarms": 15
+  },
+  "threshold_knock": {
+   "precision": 0.48333333333333334,
+   "recall": 0.90625,
+   "f1": 0.6304347826086957,
+   "accuracy": 0.5903614457831325,
+   "detected": 29,
+   "missed": 3,
+   "false_alarms": 31
+  }
+ }
+}
